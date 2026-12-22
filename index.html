@@ -21,26 +21,43 @@
     height: auto;
   }
 
-  /* ---- Header ---- */
+  /* ---- Header: logo + text on left, snow image on right ---- */
   #entete {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
-    gap: 12px;
-  }
-  #entete img {
-    max-width: 100%;
-    height: auto;
-  }
-  /* Cap the big header image so it doesn't take the whole phone screen */
-  #entete img[src="R-C.jpeg"] {
-    height: auto;
-    max-height: 600px;
-    width: auto;
+    gap: 20px;
   }
 
-  /* ---- Poster row: wraps on small screens ---- */
+  .header-text {
+    flex: 1 1 400px;
+    min-width: 0;
+  }
+
+  .logo-iasm {
+    height: 40px;      /* smaller logo */
+    width: auto;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .snow-image {
+    flex: 0 1 420px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Headings */
+  h1 { font-size: clamp(1.3rem, 4vw, 2rem); margin-top: 0; }
+  h3 { font-size: clamp(1.1rem, 3vw, 1.5rem); }
+  h5 { font-size: clamp(0.9rem, 2.5vw, 1rem); }
+
+  /* Long links / text should wrap */
+  a, p, li { overflow-wrap: anywhere; }
+
+  /* Poster row: wraps on small screens */
   .posters {
     display: flex;
     flex-wrap: wrap;
@@ -49,40 +66,35 @@
   }
   .posters img {
     width: 200px;
-    max-width: 45%;   /* two per row on phones */
+    max-width: 45%;
     height: auto;
     display: block;
   }
 
-  /* ---- Headings ---- */
-  h1 { font-size: clamp(1.3rem, 4vw, 2rem); }
-  h3 { font-size: clamp(1.1rem, 3vw, 1.5rem); }
-  h5 { font-size: clamp(0.9rem, 2.5vw, 1rem); }
-
-  /* ---- Long links / text should wrap ---- */
-  a, p, li { overflow-wrap: anywhere; }
-
-  /* ---- Extra small screens ---- */
-  @media (max-width: 600px) {
+  /* Extra small screens: stack header vertically */
+  @media (max-width: 700px) {
     body { padding: 10px; }
-    .posters img { max-width: 100%; } /* one per row */
-    #entete { justify-content: center; text-align: center; }
+    #entete { flex-direction: column; align-items: center; text-align: center; }
+    .header-text { flex: 1 1 auto; }
+    .logo-iasm { margin: 0 auto 10px; }
+    .snow-image { flex: 1 1 auto; }
+    .posters img { max-width: 100%; }
   }
 </style>
 </head>
 <body>
 
 <div id="entete">
-  <a href="https://im.hit.edu.cn/en/" target="_blank">
-    <img alt="Logo IASM" src="logo2.svg" height="60">
-  </a>
-  <img src="R-C.jpeg" alt="">
+  <div class="header-text">
+    <a href="https://im.hit.edu.cn/en/" target="_blank">
+      <img class="logo-iasm" alt="Logo IASM" src="logo2.svg">
+    </a>
+    <h1>Conference Group theory: Applications in analysis, geometry and arithmetic (IASM, Harbin, January 2027)</h1>
+    <p>Group theory plays a prominent role in analysis, geometry, and number theory. This conference aims to bring together leading experts and young researchers to discuss recent developments in the field.</p>
+  </div>
+  <img class="snow-image" src="R-C.jpeg" alt="Harbin snow festival">
 </div>
-
-<h1>Conference Group theory: Applications in analysis, geometry and arithmetic (IASM, Harbin, January 2027)</h1>
-
-<p>Group theory plays a prominent role in analysis, geometry, and number theory. This conference aims to bring together leading experts and young researchers to discuss recent developments in the field.</p>
-
+  
 <h3>Time of the conference:</h3>
 <ul>
   <li>Mini-courses: 4–8 January 2027</li>
