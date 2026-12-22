@@ -1,184 +1,244 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conference Group theory: Applications in analysis, geometry and arithmetic (IASM, Harbin, January 2027)</title>
 <style>
+  /* ---- Base responsive rules ---- */
+  * { box-sizing: border-box; }
 
-body
-{ background-color:#EAC117;
-}
+  body {
+    background-color: #EAC117;
+    margin: 0;
+    padding: 16px;
+    font-family: sans-serif;
+    line-height: 1.5;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* ---- Header ---- */
+  #entete {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  #entete img {
+    max-width: 100%;
+    height: auto;
+  }
+  /* Cap the big header image so it doesn't take the whole phone screen */
+  #entete img[src="R-C.jpeg"] {
+    height: auto;
+    max-height: 600px;
+    width: auto;
+  }
+
+  /* ---- Poster row: wraps on small screens ---- */
+  .posters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 6px;
+  }
+  .posters img {
+    width: 200px;
+    max-width: 45%;   /* two per row on phones */
+    height: auto;
+    display: block;
+  }
+
+  /* ---- Headings ---- */
+  h1 { font-size: clamp(1.3rem, 4vw, 2rem); }
+  h3 { font-size: clamp(1.1rem, 3vw, 1.5rem); }
+  h5 { font-size: clamp(0.9rem, 2.5vw, 1rem); }
+
+  /* ---- Long links / text should wrap ---- */
+  a, p, li { overflow-wrap: anywhere; }
+
+  /* ---- Extra small screens ---- */
+  @media (max-width: 600px) {
+    body { padding: 10px; }
+    .posters img { max-width: 100%; } /* one per row */
+    #entete { justify-content: center; text-align: center; }
+  }
 </style>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <Title> Conference Group theory: Applications in analysis, geometry and arithmetic (IASM, Harbin, January 2027) </Title>
 </head>
 <body>
+
 <div id="entete">
-			<a href="https://im.hit.edu.cn/en/" target="_blank"><img alt="Logo IASM" src="logo2.svg" height="60" alt="" align=""></a>
-			<img src="R-C.jpeg" height="600" alt="" align="right">
-
-		</div>
-
-
-<h1> Conference Group theory: Applications in analysis, geometry and arithmetic (IASM, Harbin, January 2027)</h1>
-
-<p> Group theory plays a prominent role in analysis, geometry, and number theory. This conference aims to bring together leading experts and young researchers to discuss recent developments in the field.</p>
-
-<h3> Time of the conference: </h3>
-<ul>
-<li> Mini-courses: 4–8 January 2027 </li>
-<li> Conference: 11–15 January 2027 </li>
-</ul>  
-
-<h3> List of mini-courses: </h3>
-<p> Four mini-courses (each around three hours) will be given on different topics related to group theory:</p>
-	<ul>
-<li>Posters:
-<br/> <div style="display: flex; gap: 4px;">
-  <img src="elyes%20class.png" alt="" style="width: 200px; display: block;">
-  <img src="Simone%20class.png" alt="" style="width: 200px; display: block;">
-  <img src="Christian%20Class.png" alt="" style="width: 200px; display: block;">
-  <img src="Thomas%20class.png" alt="" style="width: 200px; display: block;">
+  <a href="https://im.hit.edu.cn/en/" target="_blank">
+    <img alt="Logo IASM" src="logo2.svg" height="60">
+  </a>
+  <img src="R-C.jpeg" alt="">
 </div>
-</li>
 
-<li><a href="https://www.normalesup.org/~boughatt/en/index.html" target="_blank">Elyes Boughattas (Morningside Center)</a>: Monday 4<sup>th</sup> of January 14:00-17:30, Gewu Building 315
-<br/> <b>Title</b>: The Massey vanishing conjecture for number fields
-<br/> <b>Abstract</b>: Cohomology is an invariant that is not always enough to distinguish non-homotopical topological spaces. One may need to introduce additional invariants, and Massey products are one of them. 
-	Introduced by Massey and Uehara in the setting of singular cohomology, these products also have a deep interest in Galois cohomology.  
-	A famous conjecture of Mináč and Tân predicts that these products should vanish over any field.
-There are many evidences towards Mináč and Tân's conjecture in the literature. For example, in 2019, Harpaz and Wittenberg supplied a positive answer in the case of number fields, 
-by studying the Brauer-Manin obstruction to the existence of rational points on auxiliary homogeneous spaces. 
-In this mini-course, I will give an introduction to Massey products, and explain the techniques used in the work of Harpaz and Wittenberg. 
-<br/> <b>Zoom link</b>: https://zoom.us/j/93737019707?pwd=uBD0fOLWFVXkkrzaeNypuUGrbKb5iN.1
-<br/> <b>Meeting ID</b>: 937 3701 9707, <b>PWD</b>:0104
-</li>
-		
-<li><a href="https://sites.google.com/view/simone-blumer" target="_blank">Simone Blumer (University of Milano-Bicocca)</a>: Tuesday 5<sup>th</sup> of January 14:00-17:30, Gewu Building 315
-	<br/><b>Title</b>: Introduction to homological algebra
-	<br/><b>Abstract</b>: Homological algebra is a tool used to prove nonconstructive existence theorems in algebra (and in algebraic topology). It also identifies obstructions to carrying out various constructions: 
-	when the relevant obstructions vanish, the constructions may become possible.
-This minicourse introduces the main ideas and techniques of homological algebra, with a focus on graded algebras. We will also briefly introduce quadratic algebras and Koszul algebras, highlighting how their defining relations shape their homological properties. If time permits, we will discuss an application to Galois theory.
-<br/> <b>Zoom link</b>: https://zoom.us/j/96955158631?pwd=Vu06tTbV04lb7zdt62IOD9ttVUggIb.1
-<br/> <b>Meeting ID</b>: 969 5515 8631, <b>PWD</b>:0105
-</li>
-		
-<li><a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire (University of Besançon, FEMTO-ST)</a>: Thursday 7<sup>th</sup> of January 14:00-17:30, Mingde Building B201-1
-	<br/><b>Title</b>: Introduction to the groups $G_S$
-	<br/><b>Abstract</b>: The aim of this series of lectures is to provide an introduction to
-pro-$p$ extensions of number fields with restricted ramification,
-covering both the wild and tame cases. We will review the main results
-in the area, discuss recent developments, and highlight some open questions.
-	<br/> <b>Zoom link</b>: https://zoom.us/j/96829036251?pwd=9PGJOQWfHz1Kk9B6eQXD0fO5BiIuOs.1
-<br/> <b>Meeting ID</b>: 968 2903 6251, <b>PWD</b>:0107
-</li> 
-		
-<li><a href="https://sites.google.com/view/tweigel/home?pli=1&authuser=0" target="_blank">Thomas Weigel (University of Milano-Bicocca)</a>: Friday 8<sup>th</sup> of January 14:00-17:30, Mingde Building B201-1
-	<br/><b>Title</b>: A gentle introduction to Bass-Serre theory
-	<br/><b>Abstract</b>: Bass-Serre theory is a universal description and classification of groups acting on trees.
-It has many applications in geometric group theory, the cohomology of groups and the
-theory of lattices in semi-simple algebraic groups of low rank. Together with Stallings’ 
-decomposition theorem it can be seen as part of the 1-dimensional theory of groups.
-In the mini course we will scetch a proof of the main theorem in Bass-Serre theory, and
-discuss some immediate applications. The mini-course will address junior researchers
-in mathematics and mathematicians interested in geometric group theory.
-		<br/> <b>Zoom link</b>: https://zoom.us/j/91294337513?pwd=dam5GejPbahuPp0kHPzYQkuPsmot8o.1
-<br/> <b>Meeting ID</b>: 912 9433 7513, <b>PWD</b>:0108
-</li> 
-		</ul>
-	
-<h3> List of speakers for the conference: </h3>
+<h1>Conference Group theory: Applications in analysis, geometry and arithmetic (IASM, Harbin, January 2027)</h1>
+
+<p>Group theory plays a prominent role in analysis, geometry, and number theory. This conference aims to bring together leading experts and young researchers to discuss recent developments in the field.</p>
+
+<h3>Time of the conference:</h3>
 <ul>
-<li><a href="https://sites.google.com/view/simone-blumer" target="_blank">Simone Blumer (University of Milano-Bicocca)</a></li>
-<li><a href="https://www.normalesup.org/~boughatt/en/index.html" target="_blank">Elyes Boughattas (Morningside Center)</a></li>
-<li><a href="https://sites.google.com/view/ilariacastellano/home" target="_blank">Ilaria Castellano (University of Milano-Bicocca)</a></li>
-<li><a href="https://www.math.bgu.ac.il/~efrat/" target="_blank">Ido Efrat (Ben-Gurion University of the Negev)</a></li>
-<li><a href="https://sites.google.com/campus.unimib.it/feuerpfeil/" target="_blank">Julian Feuerpfeil (Universität Duisburg-Essen)</a></li>
-<li><a href="https://sites.google.com/site/adrgzlper/home" target="_blank">Adrian Gonzalez (Autonomous University of Madrid)</a></li>
-<li><a href="https://homepage.hit.edu.cn/guoningmath" target="_blank">Ning Guo (Harbin Institute of Technology, IASM)</a></li>
-<li><a href="https://orhamza.github.io/" target="_blank">Oussama Hamza (Harbin Institute of Technology, IASM)</a></li>
-<li><a href="https://sites.google.com/view/keping-huang/home" target="_blank">Keping Huang (Harbin Institute of Technology, IASM)</a></li>
-<li><a href="https://www.math.snu.ac.kr/~dohyeongkim/" target="_blank">Dohyeong Kim (Seoul National University)</a></li>
-<li><a href="https://sites.google.com/view/jkoenig-math" target="_blank">Joachim Koenig (Korea National University of Education)</a></li>
-<li><a href="https://sites.google.com/view/heonleemath/home" target="_blank">Heon Lee (University of Glasgow)</a></li>
-<li><a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire (University of Besançon, FEMTO-ST)</a></li>
-<li><a href="https://scholar.google.com/citations?user=8kWCyqsAAAAJ&hl=de" target="_blank">Conchita Martinez-Perez (University of Zaragoza)</a></li>
-<li><a href="https://www.math.unipd.it/en/department/people/nowras.naufel_ali_mahamoud_otmen/" target="_blank">Nowras Otmen (Università di Padova)</a></li>
-<li><a href="https://www.hse.ru/en/org/persons/64913" target="_blank">Dmitri Piontkovski (Higher School of Economics, Moscow)</a></li>
-<li><a href="https://www.impan.pl/~skalski/" target="_blank">Adam Skalski (Polish Academy of Sciences, IMPAN)</a></li>
-<li><a href="https://www.hofstra.edu/faculty-profile/?id=6818/" target="_blank"> Zoran Sunik (Hofstra University, USA)</a></li>
-<li><a href="https://jwangmathematics.wixsite.com/jwmath" target="_blank">Jun Wang (Harbin Institute of Technology, IASM)</a></li>
-<li><a href="https://sites.google.com/view/daxun" target="_blank">Daxun Wang (Tsinghua University)</a></li>
-<li><a href="https://sites.google.com/view/tweigel/home?pli=1&authuser=0" target="_blank">Thomas Weigel (University of Milano-Bicocca)</a></li>
-<li><a href="https://mat.unb.br/~pz/index.html" target="_blank">Pavel Zalesski (University of Brasília)</a></li>
+  <li>Mini-courses: 4–8 January 2027</li>
+  <li>Conference: 11–15 January 2027</li>
 </ul>
 
-<h3> Time schedule and list of abstracts of the conference: </h3>
+<h3>List of mini-courses:</h3>
+<p>Four mini-courses (each around three hours) will be given on different topics related to group theory:</p>
+
 <ul>
-	<li> <a href="Time schedule conference2.pdf"target="_blank">Time schedule</a></li>
-	<li> <a href="abstract conference.md"target="_blank">List of abstracts</a> </li>
+  <li>Posters:
+    <div class="posters">
+      <img src="elyes%20class.png" alt="">
+      <img src="Simone%20class.png" alt="">
+      <img src="Christian%20Class.png" alt="">
+      <img src="Thomas%20class.png" alt="">
+    </div>
+  </li>
+
+  <li>
+    <a href="https://www.normalesup.org/~boughatt/en/index.html" target="_blank">Elyes Boughattas (Morningside Center)</a>:
+    Monday 4<sup>th</sup> of January 14:00-17:30, Gewu Building 315
+    <br/><b>Title</b>: The Massey vanishing conjecture for number fields
+    <br/><b>Abstract</b>: Cohomology is an invariant that is not always enough to distinguish non-homotopical topological spaces. One may need to introduce additional invariants, and Massey products are one of them.
+    Introduced by Massey and Uehara in the setting of singular cohomology, these products also have a deep interest in Galois cohomology.
+    A famous conjecture of Mináč and Tân predicts that these products should vanish over any field.
+    There are many evidences towards Mináč and Tân's conjecture in the literature. For example, in 2019, Harpaz and Wittenberg supplied a positive answer in the case of number fields,
+    by studying the Brauer-Manin obstruction to the existence of rational points on auxiliary homogeneous spaces.
+    In this mini-course, I will give an introduction to Massey products, and explain the techniques used in the work of Harpaz and Wittenberg.
+    <br/><b>Zoom link</b>: https://zoom.us/j/93737019707?pwd=uBD0fOLWFVXkkrzaeNypuUGrbKb5iN.1
+    <br/><b>Meeting ID</b>: 937 3701 9707, <b>PWD</b>: 0104
+  </li>
+
+  <li>
+    <a href="https://sites.google.com/view/simone-blumer" target="_blank">Simone Blumer (University of Milano-Bicocca)</a>:
+    Tuesday 5<sup>th</sup> of January 14:00-17:30, Gewu Building 315
+    <br/><b>Title</b>: Introduction to homological algebra
+    <br/><b>Abstract</b>: Homological algebra is a tool used to prove nonconstructive existence theorems in algebra (and in algebraic topology). It also identifies obstructions to carrying out various constructions:
+    when the relevant obstructions vanish, the constructions may become possible.
+    This minicourse introduces the main ideas and techniques of homological algebra, with a focus on graded algebras. We will also briefly introduce quadratic algebras and Koszul algebras, highlighting how their defining relations shape their homological properties. If time permits, we will discuss an application to Galois theory.
+    <br/><b>Zoom link</b>: https://zoom.us/j/96955158631?pwd=Vu06tTbV04lb7zdt62IOD9ttVUggIb.1
+    <br/><b>Meeting ID</b>: 969 5515 8631, <b>PWD</b>: 0105
+  </li>
+
+  <li>
+    <a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire (University of Besançon, FEMTO-ST)</a>:
+    Thursday 7<sup>th</sup> of January 14:00-17:30, Mingde Building B201-1
+    <br/><b>Title</b>: Introduction to the groups $G_S$
+    <br/><b>Abstract</b>: The aim of this series of lectures is to provide an introduction to
+    pro-$p$ extensions of number fields with restricted ramification,
+    covering both the wild and tame cases. We will review the main results
+    in the area, discuss recent developments, and highlight some open questions.
+    <br/><b>Zoom link</b>: https://zoom.us/j/96829036251?pwd=9PGJOQWfHz1Kk9B6eQXD0fO5BiIuOs.1
+    <br/><b>Meeting ID</b>: 968 2903 6251, <b>PWD</b>: 0107
+  </li>
+
+  <li>
+    <a href="https://sites.google.com/view/tweigel/home?pli=1&authuser=0" target="_blank">Thomas Weigel (University of Milano-Bicocca)</a>:
+    Friday 8<sup>th</sup> of January 14:00-17:30, Mingde Building B201-1
+    <br/><b>Title</b>: A gentle introduction to Bass-Serre theory
+    <br/><b>Abstract</b>: Bass-Serre theory is a universal description and classification of groups acting on trees.
+    It has many applications in geometric group theory, the cohomology of groups and the
+    theory of lattices in semi-simple algebraic groups of low rank. Together with Stallings'
+    decomposition theorem it can be seen as part of the 1-dimensional theory of groups.
+    In the mini course we will scetch a proof of the main theorem in Bass-Serre theory, and
+    discuss some immediate applications. The mini-course will address junior researchers
+    in mathematics and mathematicians interested in geometric group theory.
+    <br/><b>Zoom link</b>: https://zoom.us/j/91294337513?pwd=dam5GejPbahuPp0kHPzYQkuPsmot8o.1
+    <br/><b>Meeting ID</b>: 912 9433 7513, <b>PWD</b>: 0108
+  </li>
 </ul>
-	
-<h3> Scientific committee: </h3>
-<ul>
 
-<li><a href="https://quanhuaxu.pages.math.cnrs.fr/" target="_blank">Quanhua Xu (IASM)</a></li> 
-<li><a href="https://www.math.uwo.ca/people/faculty/minac.html" target="_blank">Jan Minac (Western University, Canada)</a></li> 
-<li><a href="https://www.math.ucla.edu/~merkurev/" target="_blank">Alexander Merkurjev (UCLA)</a></li> 
-<li><a href="https://math.cornell.edu/ravi-ramakrishna" target="_blank">Ravi Ramakrishna (Cornell University)</a></li>
+<h3>List of speakers for the conference:</h3>
+<ul>
+  <li><a href="https://sites.google.com/view/simone-blumer" target="_blank">Simone Blumer (University of Milano-Bicocca)</a></li>
+  <li><a href="https://www.normalesup.org/~boughatt/en/index.html" target="_blank">Elyes Boughattas (Morningside Center)</a></li>
+  <li><a href="https://sites.google.com/view/ilariacastellano/home" target="_blank">Ilaria Castellano (University of Milano-Bicocca)</a></li>
+  <li><a href="https://www.math.bgu.ac.il/~efrat/" target="_blank">Ido Efrat (Ben-Gurion University of the Negev)</a></li>
+  <li><a href="https://sites.google.com/campus.unimib.it/feuerpfeil/" target="_blank">Julian Feuerpfeil (Universität Duisburg-Essen)</a></li>
+  <li><a href="https://sites.google.com/site/adrgzlper/home" target="_blank">Adrian Gonzalez (Autonomous University of Madrid)</a></li>
+  <li><a href="https://homepage.hit.edu.cn/guoningmath" target="_blank">Ning Guo (Harbin Institute of Technology, IASM)</a></li>
+  <li><a href="https://orhamza.github.io/" target="_blank">Oussama Hamza (Harbin Institute of Technology, IASM)</a></li>
+  <li><a href="https://sites.google.com/view/keping-huang/home" target="_blank">Keping Huang (Harbin Institute of Technology, IASM)</a></li>
+  <li><a href="https://www.math.snu.ac.kr/~dohyeongkim/" target="_blank">Dohyeong Kim (Seoul National University)</a></li>
+  <li><a href="https://sites.google.com/view/jkoenig-math" target="_blank">Joachim Koenig (Korea National University of Education)</a></li>
+  <li><a href="https://sites.google.com/view/heonleemath/home" target="_blank">Heon Lee (University of Glasgow)</a></li>
+  <li><a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire (University of Besançon, FEMTO-ST)</a></li>
+  <li><a href="https://scholar.google.com/citations?user=8kWCyqsAAAAJ&hl=de" target="_blank">Conchita Martinez-Perez (University of Zaragoza)</a></li>
+  <li><a href="https://www.math.unipd.it/en/department/people/nowras.naufel_ali_mahamoud_otmen/" target="_blank">Nowras Otmen (Università di Padova)</a></li>
+  <li><a href="https://www.hse.ru/en/org/persons/64913" target="_blank">Dmitri Piontkovski (Higher School of Economics, Moscow)</a></li>
+  <li><a href="https://www.impan.pl/~skalski/" target="_blank">Adam Skalski (Polish Academy of Sciences, IMPAN)</a></li>
+  <li><a href="https://www.hofstra.edu/faculty-profile/?id=6818/" target="_blank">Zoran Sunik (Hofstra University, USA)</a></li>
+  <li><a href="https://jwangmathematics.wixsite.com/jwmath" target="_blank">Jun Wang (Harbin Institute of Technology, IASM)</a></li>
+  <li><a href="https://sites.google.com/view/daxun" target="_blank">Daxun Wang (Tsinghua University)</a></li>
+  <li><a href="https://sites.google.com/view/tweigel/home?pli=1&authuser=0" target="_blank">Thomas Weigel (University of Milano-Bicocca)</a></li>
+  <li><a href="https://mat.unb.br/~pz/index.html" target="_blank">Pavel Zalesski (University of Brasília)</a></li>
 </ul>
 
-
-<h3> Organizing committee </h3>
+<h3>Time schedule and list of abstracts of the conference:</h3>
 <ul>
-<li><a href="https://scholar.xjtlu.edu.cn/en/persons/LiCai/" target="_blank"> Li Cai (Xi'an Jiaotong-Liverpool University, Suzhou) </a></li>
-	
-<li><a href="https://orhamza.github.io/" target="_blank"> Oussama Hamza (IASM) </a></li>
-	
-<li> Yuanyuan Jing (IASM) </li>
+  <li><a href="Time schedule conference2.pdf" target="_blank">Time schedule</a></li>
+  <li><a href="abstract conference.md" target="_blank">List of abstracts</a></li>
+</ul>
 
-<li> Ting Lu (IASM)</li>
+<h3>Scientific committee:</h3>
+<ul>
+  <li><a href="https://quanhuaxu.pages.math.cnrs.fr/" target="_blank">Quanhua Xu (IASM)</a></li>
+  <li><a href="https://www.math.uwo.ca/people/faculty/minac.html" target="_blank">Jan Minac (Western University, Canada)</a></li>
+  <li><a href="https://www.math.ucla.edu/~merkurev/" target="_blank">Alexander Merkurjev (UCLA)</a></li>
+  <li><a href="https://math.cornell.edu/ravi-ramakrishna" target="_blank">Ravi Ramakrishna (Cornell University)</a></li>
+</ul>
 
-<li>Zhizheng Yu (IASM)</li>
-				
-			</ul>
-            
-<h3> Contact </h3>
-	<p> If you want to participate, please contact the organizers using either, the following emaill address, or filling the following form, or registering to the following wechat group: </p>
-<li> <b> Email: </b> HarbinGTConference2027[at]gmail[dot]com </li>
-<li> <a href="https://docs.google.com/forms/d/e/1FAIpQLSeIJuC9NboiUWXEUNExkeNTX7a_NSRdcX99pZKwcy_CHvrPMw/viewform?usp=publish-editor" target="_blank">Google form</a>
-<li> <b> Wechat: </b>  <img src="mmqrcode1797840529724.png" alt="WeChat" style="vertical-align: middle; width: 200px;"> </li>
+<h3>Organizing committee</h3>
+<ul>
+  <li><a href="https://scholar.xjtlu.edu.cn/en/persons/LiCai/" target="_blank">Li Cai (Xi'an Jiaotong-Liverpool University, Suzhou)</a></li>
+  <li><a href="https://orhamza.github.io/" target="_blank">Oussama Hamza (IASM)</a></li>
+  <li>Yuanyuan Jing (IASM)</li>
+  <li>Ting Lu (IASM)</li>
+  <li>Zhizheng Yu (IASM)</li>
+</ul>
 
+<h3>Contact</h3>
+<p>If you want to participate, please contact the organizers using either, the following emaill address, or filling the following form, or registering to the following wechat group:</p>
+<ul>
+  <li><b>Email:</b> HarbinGTConference2027[at]gmail[dot]com</li>
+  <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeIJuC9NboiUWXEUNExkeNTX7a_NSRdcX99pZKwcy_CHvrPMw/viewform?usp=publish-editor" target="_blank">Google form</a></li>
+  <li><b>Wechat:</b> <img src="mmqrcode1797840529724.png" alt="WeChat" style="vertical-align: middle; width: 200px; max-width: 100%; height: auto;"></li>
+</ul>
 
-<h3> Venues: </h3>
-	<ul>
-		<li>
-			<b> Mini-Courses</b>:
-					<a href="https://im.hit.edu.cn/en/" target="_blank"> Institute for Advanced Studies in Mathematics </a>
-			<br/>Harbin Institute of Technology,
-			<br/> NO.92 West Da Zhi St.
-			<br/> Gewu Building 315 and Mingde Building B201-1
-			<br/> Harbin, China
-		</li>
-<li> <b> The conference room</b> is the lecture hall on the third floor of the Zhihui Center, International Campus: 
-	<br/> Xidazhi Street (Harbin Railway Bureau Subway Station Entrance & Exit 3 Pedestrian 320 Meters), Nangang
-	<br/> Harbin, China
-	<br/> <b> Chinese address:</b>
-	<br/> 黑龙江省哈尔滨市南岗区西大直街(铁路局地铁站3号口步行320米)
-</li>
+<h3>Venues:</h3>
+<ul>
+  <li>
+    <b>Mini-Courses</b>:
+    <a href="https://im.hit.edu.cn/en/" target="_blank">Institute for Advanced Studies in Mathematics</a>
+    <br/>Harbin Institute of Technology,
+    <br/>NO.92 West Da Zhi St.
+    <br/>Gewu Building 315 and Mingde Building B201-1
+    <br/>Harbin, China
+  </li>
+  <li>
+    <b>The conference room</b> is the lecture hall on the third floor of the Zhihui Center, International Campus:
+    <br/>Xidazhi Street (Harbin Railway Bureau Subway Station Entrance &amp; Exit 3 Pedestrian 320 Meters), Nangang
+    <br/>Harbin, China
+    <br/><b>Chinese address:</b>
+    <br/>黑龙江省哈尔滨市南岗区西大直街(铁路局地铁站3号口步行320米)
+  </li>
+  <li>
+    <b>Hotel Address</b> (front of the International Campus):
+    <br/>No.19, Xidazhi Street (Jinditie 1, 2 Haoxian Museum Station), Nangang
+    <br/>Harbin, China
+    <br/><img src="mmexport1794926331778.jpg" alt="" style="vertical-align: middle; width: 200px; max-width: 100%; height: auto;">
+    <br/><b>Several additional rooms have been reserved by the organizers for participants at the hotel listed above. The rate is 650 yuan per night (approximately USD 100).</b> Please contact the organizers if you are interested.
+  </li>
+</ul>
 
-		<li> <b> Hotel Address </b> (front of the International Campus): 
-	<br/> No.19, Xidazhi Street (Jinditie 1, 2 Haoxian Museum Station), Nangang
-	<br/> Harbin, China  
-				<br/> <img src="mmexport1794926331778.jpg" alt="" style="vertical-align: middle; width: 200px;"> 
-			<br/> <b> Several additional rooms have been reserved by the organizers for participants at the hotel listed above. The rate is 650 yuan per night (approximately USD 100). </b> Please contact the organizers if you are interested.  
-		</li>
-	</ul>
-
-
-
-
-<h5> Last update: 22<sup>nd</sup> of December 2026 </h5>
-<br> </br>
+<h5>Last update: 22<sup>nd</sup> of December 2026</h5>
 
 </body>
 </html>
